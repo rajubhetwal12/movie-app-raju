@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "3",
+      "title": "Dune",
+      "year": 2021,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": "9f29",
+      "title": "raju",
+      "genre": "romantic",
+      "year": 2006
+    },
+    {
+      "id": "2e1a",
+      "title": "apple",
+      "genre": "romantic",
+      "year": 2006
+    }
+  ]
+}
